@@ -1,0 +1,27 @@
+
+h2{
+    background-color: aqua;
+}
+ table{
+    border-radius: 50px;
+    border-style: solid;
+} 
+button{
+    background-color: chartreuse;
+}
+.abc{
+    background-color: cadetblue;
+   text-align: center;
+}
+.bcd{
+    background-color: rgb(160, 95, 114);
+   text-align: center;
+}
+#head1{
+    background-color: darkolivegreen;
+    text-align: center;
+}
+.dsa{
+    background-color: rgb(178, 157, 21);
+   text-align: center;
+}

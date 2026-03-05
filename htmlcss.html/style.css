@@ -1,0 +1,23 @@
+*{
+    background-color: aquamarine;
+}
+/* class selection */
+.abc{
+background-color: rgb(81, 255, 0);
+}
+div{
+    background-color: beige;
+    border: 5px double;
+    border-radius: 5px;
+    border-color: brown;
+}
+h1{
+    background-color: burlywood;
+}
+p{
+    background-color: rgb(222, 222, 40);
+    color: aliceblue;
+}
+#head1{
+    background-color: crimson;
+}
