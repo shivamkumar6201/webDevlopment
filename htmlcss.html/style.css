@@ -21,3 +21,17 @@ p{
 #head1{
     background-color: crimson;
 }
+#bcd{
+    width: 200px;
+    height: 200px;
+    border: solid crimson;
+    padding: 10px 10px;
+    margin: 0 auto;
+}
+#newbutton{
+     background-color: forestgreen;
+     border: color(darkolivegreen);
+     border: 2px;
+     color: azure;
+     margin: 0 auto;
+}

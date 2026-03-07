@@ -5,6 +5,7 @@ h2{
  table{
     border-radius: 50px;
     border-style: solid;
+    border-color: black;
 } 
 button{
     background-color: chartreuse;
