@@ -1,0 +1,22 @@
+#shadow sample{
+    width: 200;
+    height:200 ;
+    margin: 50px;
+    border:1px solid black ;
+    box-shadow: 10px 10px 5px 15px gray;;
+}
+#textsample{
+    text-shadow: 0.5px 0.5px 1px red;
+}
+#btn{
+    border: 1px blue;
+    background-color: blue;
+    color: antiquewhite;
+    padding: 5px 10px;
+     border-end-end-radius: 15px;
+    border-end-start-radius: 15px;
+    box-shadow: 2px 2px 1px 0px white;
+    text-shadow: 1px 1px 0px red;
+
+
+}

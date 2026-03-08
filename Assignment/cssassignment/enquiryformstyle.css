@@ -1,0 +1,82 @@
+*{
+  border-radius: 5px;
+}
+#mainDiv{
+    width: 870px;
+    margin:0 auto;
+    background-color:  rgb(192, 226, 245);
+}
+
+
+#mainHeading{
+    text-align: center;
+}
+#para1{
+    margin-left: 25px;
+}
+
+
+
+table{
+    background-color: rgb(192, 226, 245);
+    margin: 0 auto;
+    padding: 20px 20px;
+   
+}
+
+
+ #name{
+        width: 250px;
+         margin: 10px;
+        padding: 10px;
+        
+    }
+    #number{
+        width: 250px;
+         margin: 10px;
+         padding: 10px;
+    }
+
+#email{
+    width: 400px;
+     margin: 8px;
+    padding: 10px;
+}
+#qualification{
+    width: 200px;
+     margin: 10px;
+    padding: 10px;
+}
+
+#namecollage{
+    width: 600px;
+    margin: 10px;
+    padding: 10px;
+}
+
+  #year{
+    width: 300px;
+     margin: 10px;
+    padding: 10px;
+
+  }
+#branch{
+width: 300px;
+ margin: 10px;
+    padding: 10px;
+} 
+#nameofexecutive{
+    margin: 10px;
+    padding: 10px;
+    color: gray;
+    background-color: gray;
+    
+    
+}
+button{
+    border-radius: 10px;
+    text-align: center;
+    background-color: black;
+    color: aliceblue;
+    margin-left: 350px;
+}

@@ -1,4 +1,7 @@
-
+*{
+    background-color: forestgreen;
+    margin: 10px 10px;
+}
 
 button{
     background-color: rgb(13, 237, 110) ;
@@ -8,5 +11,10 @@ button{
 table{
     margin: 0 auto;
     padding: 50 50;
-    background-color: rgb(236, 241, 238)
+    background-color: aliceblue
+body{
+    color: aliceblue;
+}
+.abc{
+    background-color: rgb(13, 237, 110) ;
 }
