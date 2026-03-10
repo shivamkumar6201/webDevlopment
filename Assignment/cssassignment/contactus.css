@@ -1,0 +1,25 @@
+table{
+    background-color: aliceblue;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 5px;
+    
+
+}
+#main{
+    background-color: aliceblue;
+    width: 200px;
+    margin: 0 auto;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+body{
+     background-color: rgb(64, 173, 111);
+}
+#button{
+    background-color: rgb(69, 178, 116);
+    width: 175px;
+    border-radius: 10px;
+    color:  aliceblue ;
+}
