@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#main{
+    background-color: rgb(68, 109, 229);
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    height: 70vh;
+    padding-bottom: 30vh; 
+    align-items: end;
+}
+.card{
+    background-color: rgb(57, 161, 231);
+    max-height: fit-content;
+    padding: 20px;
+    border-radius: 10px;
+    display: grid;
+    gap: 20px;
+    width: 300px;
+}
+.form-field{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    border-bottom: 1px solid gray;
+    padding-bottom: 5px;
+   
+}
+.form-field input {
+    border: none;
+    background-color: transparent;
+    outline: none;
+    width: 100%;
+    padding: 5px;
+
+} 
+.term{
+    display: flex;
+    justify-content: space-between;
+}
+.submitButton{
+    border: 1px solid rgb(57, 161, 231);
+    background-color: rgb(57, 161, 231);
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    color: aliceblue;
+}
+.referenceLink{
+    text-align: center;
+}
+
+ .submitButton button:active{
+    background-color: aliceblue;
+    color: rgb(57, 161, 231);
+    border: 2px solid rgb(57, 161, 231);
+    font-weight: bolder;
+} 
+.submitButton button:hover{
+    background-color: aliceblue;
+    color: rgb(57, 161, 231);
+}
+.form-field input:focus{
+    border: 1px solid rgb(57, 161, 231);
+    border-radius: 5px;
+} 

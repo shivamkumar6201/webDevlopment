@@ -1,0 +1,18 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#navratra{
+    background-color: aquamarine;
+
+}
+#help{
+    position: fixed;
+    bottom: left;
+}
+#navratra{
+    background-color: aqua;
+    color: blueviolet;
+    position: sticky;
+    top: 5px;
+}

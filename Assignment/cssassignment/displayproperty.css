@@ -1,0 +1,33 @@
+#mydiv,#mydiv2,#mydiv3{
+    background-color: aquamarine;
+    width: 200px;
+    height: 200px;
+   border: 1px solid black;
+   display: inline;
+   
+}
+/* #span,#span2,#span3{
+     background-color: aquamarine;
+    width: 200px;
+    height: 200px;
+   border: 1px solid black;
+} */
+/* #mydiv2{
+    display: inline;
+} */
+#span{
+    display: block;
+      width: 200px;
+    height: 200px;
+     background-color: aquamarine;
+}
+.a{
+    width: 200px;
+    height: 200px;
+    
+}
+/* .b{
+    width: 300px;
+    height: 300px;
+} */
+
