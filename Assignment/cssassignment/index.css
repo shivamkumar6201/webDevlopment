@@ -1,0 +1,16 @@
+*{
+    background-color: chocolate;
+    margin: 10px;
+    padding: 10px;
+}
+
+
+table{
+    background-color: aquamarine;
+    color: rgb(150, 205, 22);
+    display: flex;
+    margin: 10 px;
+    padding: 10px;
+    border: 1px solid blackl;
+   
+}

@@ -2,17 +2,22 @@
     margin: 0px;
     padding: 0px;
 }
-#navratra{
+#head{
+    padding: 10px;
+    position: sticky;
+    top: 10px;
     background-color: aquamarine;
-
+    z-index: 99;
 }
 #help{
     position: fixed;
-    bottom: left;
+    bottom: right;
+    background-color: crimson;
+    color: aliceblue;
 }
 #navratra{
     background-color: aqua;
     color: blueviolet;
-    position: sticky;
+    position: static;
     top: 5px;
 }

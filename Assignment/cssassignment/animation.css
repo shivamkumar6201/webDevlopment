@@ -1,0 +1,14 @@
+#div1{
+    height: 20px;
+    width: 100px;
+    border: 1px solid black;
+    overflow: hidden;
+    text-wrap-mode: nowrap;
+}
+#div1:hover{
+    width: 200px;
+    transition: width 3s linear 2s;
+}
+#div2{
+    
+}
