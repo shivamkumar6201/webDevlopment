@@ -1,0 +1,190 @@
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+  
+    body{
+      background-image: url('./image/ferne-back-ground.png');
+      background-size: cover;
+      background-repeat: no-repeat;
+      text-decoration: aliceblue;
+      font-size: x-large;
+      margin: 0;
+    }
+    button{
+        background-color: #eca116;
+        border-radius: 30px;
+        margin-right: 150px;
+        text-align: center;
+        color: aliceblue;
+        font-size: medium;
+       padding: 8px 20px;
+      
+    }
+   
+    .icon{
+        color: aliceblue;
+    }
+    .logo{
+          font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  padding-left: 100px;
+  font-size: xx-large;
+    }
+    h1{
+         font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  /* padding-left: 100px; */
+  font-size: 60px;
+  color: aliceblue;
+    }
+    p{
+        color: aliceblue;
+        font-size: medium;
+    }
+    /* .front-small-text{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: large;
+        color: aliceblue; */
+    
+        .content-container {
+         margin-top: 15px;
+            max-width: 600px; 
+        }
+    
+    a{
+        font-size: medium;
+    }
+    .navbar{
+        margin-left: 300px;
+    }
+    .offer-section{background-color: rgb(244, 242, 242);
+  margin-top: 100px;
+  padding: 50px 0;
+
+    }
+    .offer img{
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 5px solid #FFA500;
+        
+    }
+    .offer-detail h1{
+        font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+   padding-left: 100px; 
+  font-size: xx-large;
+  color: rgb(242, 241, 241);
+    } 
+    .offer-detail h6{ 
+         font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+   padding-left: 100px; 
+  font-size: xx-large;
+  color: rgb(250, 249, 249);
+    }
+    
+   .offer-card {
+  background-color: #222831;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.menu {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.menu-title {
+  font-family: "Dancing Script", cursive;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.menu-filters button {
+  border: none;
+  background: none;
+  margin: 10px;
+  font-size: 18px;
+  padding: 8px 20px;
+  border-radius: 20px;
+}
+
+.menu-filters .active {
+  background-color: #222831;
+  color: white;
+}
+
+.menu-card {
+  background-color: #222831;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  margin-bottom: 30px;
+}
+
+
+
+.item-img {
+ 
+   width: 70px;
+        height: 70px;
+        
+       
+        border: 5px solid #FFA500;;
+}
+
+/* CONTENT */
+.menu-content {
+  padding: 20px;
+}
+
+.menu-content h5 {
+  font-weight: bold;
+}
+
+/* FOOTER */
+.menu-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-footer button {
+  background-color: #FFA500;
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+}
+h6{
+
+  color: aliceblue;
+}
+span{
+
+  color: aliceblue;
+}
+.item-card{
+ background-color: #222831;
+border-radius: 15px;
+overflow: hidden;
+ 
+
+} 
